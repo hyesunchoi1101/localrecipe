@@ -3,3 +3,6 @@ Ingredients
 - onions
 - cilantro
 - salt
+
+# can also edit in github.com and then git pull from terminal
+- honey
